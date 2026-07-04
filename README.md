@@ -65,7 +65,7 @@ A large-scale biological dataset containing more than 36,000 protein sequence pa
 | Metric | Value |
 |---|---|
 | Accuracy | ~50% |
-| Precision | ~49% |
+| Precision | ~50% |
 | Recall | ~49% |
 | F1 Score | ~49% |
 
